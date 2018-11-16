@@ -10,3 +10,4 @@ Anna:
 Mina ei saanud alguses asja tööle, kuna kirjutasin koodi algelises keskkonnas (textedit). Oskariga nuputasime pikalt, mis probleem on, aga lõpuks tõmbasin Marteni järgi endal PyCharmi ning sealt edasi avastasin, kui palju mugavam on koodi jaoks mõeldud keskkonnas koodi kirjutada ja ka asi hakkas ise tööle. Lisaks oli mul UTF-8 kodeeringuga probleeme, kuid UTF-16 kodeeringuga kadusid need mured.
 
 Marten:
+Esialgu tekitas Git'i kasutamine probleeme, mis järjekorras ja kuidas asju teha. Hetkel suuri probleeme pole ette tulnud, üritan järjest õppida ja areneda. Codeacademy tutorialid olid väga kasuks ja väga huvitavad.
